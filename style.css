@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: aquamarine;
+}
+.container{
+    width: 90%;
+    max-width: 400px;
+    border: solid rgb(240, 225, 197);
+    border-radius: 10px;
+    background-color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.cont-text{
+    width: 100%;
+    display: flex;
+    justify-content: left;
+}
+.cont-input{
+    width: 80%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+}
+.cont-input input{
+    width: 100%;
+    border: solid aquamarine;
+    outline: none;
+    border-radius: 10px;
+}
+
+.cont-img{
+    height: 0px;
+    width: 0px;
+    border: solid aquamarine;
+    margin: 5px 0px;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: height 1s ease, width 1s ease;
+}
+.active{
+    height: 250px;
+    width: 250px;
+}
+.cont-img img{
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    
+}
+.button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.button button{
+    min-width: 100px;
+    min-height: 30px;
+    border-radius: 10px;
+    background-color: rgb(50, 162, 125);
+    color: white;
+    font-weight: 700;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
